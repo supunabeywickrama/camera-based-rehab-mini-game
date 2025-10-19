@@ -2,6 +2,12 @@
 *A lightweight, camera-based rehab mini-game that turns finger movement into real-time gameplay.*
 
 ---
+<img width="1377" height="822" alt="image" src="https://github.com/user-attachments/assets/32f99938-28b6-40d0-81e8-407e72eda0bb" />
+
+---
+<img width="1378" height="813" alt="image" src="https://github.com/user-attachments/assets/939352ff-6af4-417d-9cce-ef214599a041" />
+
+---
 
 ## 🧠 What It Is
 
